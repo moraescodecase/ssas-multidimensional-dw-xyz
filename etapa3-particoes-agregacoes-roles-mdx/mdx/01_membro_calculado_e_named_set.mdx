@@ -1,0 +1,37 @@
+-- ============================================================================
+-- Consultas e Cálculos MDX — Cubo Multidimensional [DW XYZ] (Etapa 3)
+-- ============================================================================
+
+-- 1. Definição do Membro Calculado [Measures].[% Venda] (Participação sobre o Total Geral)
+CREATE MEMBER CURRENTCUBE.[Measures].[% Venda]
+ AS [Measures].[Valor Total Venda] /
+    (
+        [Measures].[Valor Total Venda],
+        ROOT([Dim Regiao Venda]),
+        ROOT([Dim Produto]),
+        ROOT([Dim Cliente]),
+        ROOT([Dim Tempo]),
+        ROOT([Dim Tempo ID Entrega])
+    ),
+ FORMAT_STRING = "Percent",
+ VISIBLE = 1;
+
+-- 2. Consulta Analítica de Validação do Membro Calculado por País
+SELECT
+    { [Measures].[Valor Total Venda], [Measures].[% Venda] } ON COLUMNS,
+    NON EMPTY [Dim Regiao Venda].[Pais].MEMBERS ON ROWS
+FROM [DW XYZ];
+
+-- 3. Definição do Conjunto Nomeado Dinâmico [Bikes and Accessories]
+CREATE DYNAMIC SET CURRENTCUBE.[Bikes and Accessories]
+ AS {
+        [Dim Produto].[Categoria].&[Accessories],
+        [Dim Produto].[Categoria].&[Bikes]
+    };
+
+-- 4. Consulta Analítica utilizando o Named Set nos anos de 2007 e 2008
+SELECT
+    { [Dim Tempo].[Ano].&[2007], [Dim Tempo].[Ano].&[2008] } ON COLUMNS,
+    [Bikes and Accessories] ON ROWS
+FROM [DW XYZ]
+WHERE ( [Measures].[Valor Total Venda] );

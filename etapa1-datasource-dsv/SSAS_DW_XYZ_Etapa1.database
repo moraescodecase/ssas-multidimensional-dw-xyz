@@ -1,0 +1,20 @@
+<Database xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c538b13a-4009-4821-8cbc-5641b8526d07" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>SSAS_DW_XYZ_Etapa1</ID>
+  <Name>SSAS_DW_XYZ_Etapa1</Name>
+  <CreatedTimestamp>2026-12-07T21:11:19.7836372</CreatedTimestamp>
+  <LastSchemaUpdate>2026-12-07T21:11:19.7836372</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ProjectType</Name>
+      <Value>Multidimensional</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00</LastProcessed>
+  <State>Unprocessed</State>
+  <Language>1033</Language>
+  <Collation>Latin1_General_CI_AS</Collation>
+  <DataSourceImpersonationInfo>
+    <ImpersonationMode>Default</ImpersonationMode>
+    <ImpersonationInfoSecurity>Unchanged</ImpersonationInfoSecurity>
+  </DataSourceImpersonationInfo>
+</Database>

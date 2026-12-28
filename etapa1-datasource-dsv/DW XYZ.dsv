@@ -1,0 +1,115 @@
+<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="de1eb268-95e7-42f0-844a-53e20aaf72ff" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW XYZ</ID>
+  <Name>DW XYZ</Name>
+  <CreatedTimestamp>2026-12-07T21:11:19.7836372</CreatedTimestamp>
+  <LastSchemaUpdate>2026-12-07T21:11:19.7836372</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts>
+          <Diagram dwd:design-time-name="283268af-4bf3-4cb7-bb5f-c6db958dee74">
+            <dwd:DiagramName>_ALL_TABLES_</dwd:DiagramName>
+            <dwd:Shapes>
+          <dwd:Shape dwd:design-time-name="5208165c-1be1-4a89-8eb6-e0dac5bd64c5" dwd:ShapeID="DimProduto" dwd:Location="40,40" dwd:Size="220,300" />
+          <dwd:Shape dwd:design-time-name="f5484608-c530-4328-8292-6d0d7f82afe5" dwd:ShapeID="DimTempo" dwd:Location="40,420" dwd:Size="220,300" />
+          <dwd:Shape dwd:design-time-name="e101b88a-f3c0-4c0c-b863-05e9e524a7af" dwd:ShapeID="FatoInventario" dwd:Location="420,140" dwd:Size="220,300" />
+            </dwd:Shapes>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value></Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DW XYZ</DataSourceID>
+  <Schema>
+    <xs:schema id="DW_XYZ" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DW_XYZ" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DimProduto" msprop:DbTableName="DimProduto" msprop:FriendlyName="DimProduto" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="160fa1a2-a899-4c68-9bd1-9e28386b82b9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DimProduto_ID" msprop:DbColumnName="DimProduto_ID" msprop:design-time-name="e3318899-3ed3-4eb3-965b-d4ad4f6ab697" type="xs:int" />
+                  <xs:element name="DimProduto_APP" msprop:DbColumnName="DimProduto_APP" msprop:design-time-name="38d807af-a734-4c4f-b80b-b521ff5c8585" type="xs:string" minOccurs="0" />
+                  <xs:element name="Produto" msprop:DbColumnName="Produto" msprop:design-time-name="0ba95024-b1d1-4a68-8444-93165dfa8351" type="xs:string" minOccurs="0" />
+                  <xs:element name="Produto_Frances" msprop:DbColumnName="Produto_Frances" msprop:design-time-name="16c0b84b-bba2-4aba-85ed-abb4d1cd32ee" type="xs:string" minOccurs="0" />
+                  <xs:element name="Descricao" msprop:DbColumnName="Descricao" msprop:design-time-name="07a1f7d6-8206-419b-adb8-99c4aeda063c" type="xs:string" minOccurs="0" />
+                  <xs:element name="Descricao_Frances" msprop:DbColumnName="Descricao_Frances" msprop:design-time-name="da2a1ef9-6539-4f51-a933-bbb27cad0cab" type="xs:string" minOccurs="0" />
+                  <xs:element name="SubCategoria_ID" msprop:DbColumnName="SubCategoria_ID" msprop:design-time-name="059cf2a4-d567-49bd-be7c-fe84d936a2fd" type="xs:int" minOccurs="0" />
+                  <xs:element name="SubCategoria" msprop:DbColumnName="SubCategoria" msprop:design-time-name="990bb516-47c8-4649-b8e8-48c7c29fc26d" type="xs:string" minOccurs="0" />
+                  <xs:element name="SubCategoria_Frances" msprop:DbColumnName="SubCategoria_Frances" msprop:design-time-name="662b281e-a109-404e-8604-15d07971e786" type="xs:string" minOccurs="0" />
+                  <xs:element name="Categoria_ID" msprop:DbColumnName="Categoria_ID" msprop:design-time-name="e6983caf-ffbd-433c-8a20-9f774aad7abc" type="xs:int" minOccurs="0" />
+                  <xs:element name="Categoria" msprop:DbColumnName="Categoria" msprop:design-time-name="fb696a29-4249-474c-bab7-db818627fa42" type="xs:string" minOccurs="0" />
+                  <xs:element name="Categoria_Frances" msprop:DbColumnName="Categoria_Frances" msprop:design-time-name="c9944a15-6672-4756-9596-b2551ec86fa6" type="xs:string" minOccurs="0" />
+                  <xs:element name="Cor" msprop:DbColumnName="Cor" msprop:design-time-name="64649ca7-5606-4f44-b13d-ed5a421e9d5d" type="xs:string" minOccurs="0" />
+                  <xs:element name="Preco" msprop:DbColumnName="Preco" msprop:design-time-name="b8596876-5010-44e8-a38b-7cd6ab8c3936" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="Tamanho" msprop:DbColumnName="Tamanho" msprop:design-time-name="0ef42ffb-35d5-42d9-aca7-7c19c4c6e909" type="xs:string" minOccurs="0" />
+                  <xs:element name="Modelo" msprop:DbColumnName="Modelo" msprop:design-time-name="5f0c1a80-744e-4b35-918e-ccc533087155" type="xs:string" minOccurs="0" />
+                  <xs:element name="Status" msprop:DbColumnName="Status" msprop:design-time-name="baa81f93-8895-4e21-a9e3-9ebf65c3b7d2" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTempo" msprop:DbTableName="DimTempo" msprop:FriendlyName="DimTempo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="be1a5dae-0980-4333-a712-b5d88d59d093">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DimTempo_ID" msprop:DbColumnName="DimTempo_ID" msprop:design-time-name="57d0529c-8a08-43e7-b0be-6925cd38a366" type="xs:int" />
+                  <xs:element name="Data" msprop:DbColumnName="Data" msprop:design-time-name="970637f6-f47f-46c0-861b-48aea56055d0" type="xs:dateTime" />
+                  <xs:element name="Mes_Numero" msprop:DbColumnName="Mes_Numero" msprop:design-time-name="66117f61-b70e-48f0-b5d8-ab86ebab6040" type="xs:short" />
+                  <xs:element name="Mes" msprop:DbColumnName="Mes" msprop:design-time-name="4b366713-95b6-494e-9fb5-8ea81df0b3db" type="xs:string" />
+                  <xs:element name="Mes_Frances" msprop:DbColumnName="Mes_Frances" msprop:design-time-name="cb128d90-bdb1-4255-b90e-83ab65414851" type="xs:string" />
+                  <xs:element name="Semestre" msprop:DbColumnName="Semestre" msprop:design-time-name="cd0dc2fb-8676-4e35-99ab-ada9ec6a8e06" type="xs:short" />
+                  <xs:element name="Ano" msprop:DbColumnName="Ano" msprop:design-time-name="e1ff417e-bd32-4805-b978-f1190e6105ba" type="xs:short" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FatoInventario" msprop:DbTableName="FatoInventario" msprop:FriendlyName="FatoInventario" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e6cce440-d7f6-4154-9ff2-fa59ce2f5093">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DimProduto_ID" msprop:DbColumnName="DimProduto_ID" msprop:design-time-name="0e033007-004c-422d-9aa6-c0f34038c84c" type="xs:int" />
+                  <xs:element name="DimTempo_ID" msprop:DbColumnName="DimTempo_ID" msprop:design-time-name="a3715349-52a1-438d-834b-3efa3f1bc3e9" type="xs:int" />
+                  <xs:element name="Qtd_Entrada" msprop:DbColumnName="Qtd_Entrada" msprop:design-time-name="b33475cd-d303-42c7-8937-7857a0103e91" type="xs:int" />
+                  <xs:element name="Qtd_Saida" msprop:DbColumnName="Qtd_Saida" msprop:design-time-name="fd01fcfe-3002-465b-8c76-26b40c127ed4" type="xs:int" />
+                  <xs:element name="Qtd_Saldo" msprop:DbColumnName="Qtd_Saldo" msprop:design-time-name="2d246f6d-23a6-464f-9995-20c667106d98" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimProduto" />
+          <xs:field xpath="DimProduto_ID" />
+        </xs:unique>
+        <xs:unique name="Constraint2" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTempo" />
+          <xs:field xpath="DimTempo_ID" />
+        </xs:unique>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="fk_FatoInventario_DimProduto" msdata:parent="dbo_DimProduto" msdata:child="dbo_FatoInventario" msdata:parentkey="DimProduto_ID" msdata:childkey="DimProduto_ID" msprop:design-time-name="e81957d6-4fba-4367-b576-84f4b0f951ce" />
+          <msdata:Relationship name="fk_FatoInventario_DimTempo" msdata:parent="dbo_DimTempo" msdata:child="dbo_FatoInventario" msdata:parentkey="DimTempo_ID" msdata:childkey="DimTempo_ID" msprop:design-time-name="4a8c9e25-c9ab-466c-9962-4c483999a800" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+  </Schema>
+</DataSourceView>

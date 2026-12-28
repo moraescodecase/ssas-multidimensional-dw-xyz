@@ -1,0 +1,278 @@
+<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c13c28f3-4921-41cb-9f8f-28137c36e83c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW Fato Vendas</ID>
+  <Name>DW Fato Vendas</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="546527fb-8c4e-4568-8d81-a3dbbb693fce">
+      <ID>Dimensao Produto</ID>
+      <Name>Dimensao Produto</Name>
+      <DimensionID>Dimensao Produto</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8b958f5c-a466-45d9-901b-7f2df995c852">
+          <AttributeID>Dim Produto ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="63590126-cecc-4404-8242-b799c7ec05c8">
+          <AttributeID>Categoria</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1189911e-9c42-425b-bf0f-2a444d2b12a9">
+          <AttributeID>SubCategoria</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c421317f-a54d-4e88-bb85-96c139dce155">
+          <AttributeID>Cor</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="26e2192e-3bf2-48a4-8b9b-052f54b7f971">
+          <AttributeID>Modelo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="229a9e84-1a62-4ffa-891f-a5760b06938b">
+          <AttributeID>Tamanho</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="38571494-2e53-49e2-aeb7-9ec47b8c7860">
+          <AttributeID>Status</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="b7c387fe-082a-4e20-9d34-1a5d381aa05f">
+      <ID>Dimensao Tempo</ID>
+      <Name>Dimensao Tempo</Name>
+      <DimensionID>Dimensao Tempo</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="69bdac71-ec58-4219-b9ed-7a4d941796dc">
+          <AttributeID>Dim Tempo ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ceb31358-d69f-4a2d-933b-02ac0a9dcc73">
+          <AttributeID>Ano</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f5faed6c-4087-4bd9-95db-cca50b205ad9">
+          <AttributeID>Semestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="93a74b04-580a-4afb-8730-4f4d08c29e86">
+          <AttributeID>Mes</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9b6476ff-19ef-4589-be83-a7636e0a12b9">
+          <AttributeID>Data</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="94cf2ff3-8b16-44a8-ae33-89df54a99623">
+          <HierarchyID>Ano-Semestre-Mes-Data</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="6cd1b5bd-efcf-4c1a-a8f5-64ee87ffd8e2">
+      <ID>Dimensao Cliente</ID>
+      <Name>Dimensao Cliente</Name>
+      <DimensionID>Dimensao Cliente</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="3bdbf997-c056-4530-b68e-76f06e8db86f">
+          <AttributeID>Dim Cliente ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ee8a5cbc-8fe3-4aa7-9814-f0fe653c1f28">
+          <AttributeID>Estado Civil</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8c7b1502-36ca-47a8-b27e-1773d671172a">
+          <AttributeID>Sexo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="dd7c89af-e199-4d0f-b6f2-0ff1cb90742b">
+          <AttributeID>Formacao</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f73f5e02-b2a1-4951-93cd-ac3035ddcc98">
+          <AttributeID>Ocupacao</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d4934800-2235-4666-940a-a85267f0a5d6">
+          <AttributeID>Cidade</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="68a45d7b-91bd-4295-9f48-c484ac1e0447">
+          <AttributeID>Pais</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b7dad8b-6380-4139-93dd-238b38552330">
+          <AttributeID>Filhos</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="77a6df54-9881-4963-b822-124fcca4ebbe">
+      <ID>Dimensao Regiao Venda</ID>
+      <Name>Dimensao Regiao Venda</Name>
+      <DimensionID>Dimensao Regiao Venda</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="96143811-a36e-49df-96af-7360f747622a">
+          <AttributeID>Dim Regiao Venda ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ba69cb40-35d9-46dc-bbff-07ddca091d5f">
+          <AttributeID>Regiao</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ab2ad69d-b68c-4527-ad1b-012642e8cf1c">
+          <AttributeID>Pais</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="92d543a9-3eb2-4e72-806c-8aec4ab0e8ac">
+          <AttributeID>Pais Grupo</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="1c58c4e5-1f1c-4bed-9c1f-c70bfdf28fae">
+      <ID>Fato Vendas</ID>
+      <Name>Fato Vendas</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="e57adf39-dda9-4651-af96-7aa421ffe1a5">
+          <ID>Valor Total Venda</ID>
+          <Name>Valor Total Venda</Name>
+          <Source dwd:design-time-name="97cc1767-46c6-481a-84d5-209340894754">
+            <DataType>Currency</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b231ff5a-40be-4506-9ea6-56a0053e957e">
+              <TableID>dbo_FatoVendas</TableID>
+              <ColumnID>Valor_TotalVenda</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>Currency</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="05f5c1e1-61b7-412c-87cf-1bf97750f55d">
+          <ID>Qtd Vendida</ID>
+          <Name>Qtd Vendida</Name>
+          <Source dwd:design-time-name="13415325-8f2d-4a04-9705-d0fd8f2e5d7a">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1383d4cf-aa58-4848-abbc-a71cf5b2a039">
+              <TableID>dbo_FatoVendas</TableID>
+              <ColumnID>Qtd_Vendida</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5d3088dd-fc66-45af-af99-fa8ea3acb2ea">
+          <ID>Fato Vendas Contagem</ID>
+          <Name>Fato Vendas Contagem</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="5fbb02c4-e240-400f-81f1-bb1882e99425">
+            <DataType>Integer</DataType>
+            <Source xsi:type="RowBinding" dwd:design-time-name="07afb160-7ee8-462d-9ee0-aa9417a832fc">
+              <TableID>dbo_FatoVendas</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b128f928-4df6-42b0-8a10-6ea7633f69bb">
+          <CubeDimensionID>Dimensao Produto</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7f82b344-0e49-40e3-832c-f16f13daa102">
+              <AttributeID>Dim Produto ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3402ba42-fffd-4b6c-8f76-0a0f9fe0c533">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="324804f2-ff2c-4090-85a4-b7b6faf71224">
+                    <TableID>dbo_FatoVendas</TableID>
+                    <ColumnID>DimProduto_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="77e46359-b4d9-4290-8d97-ebf9b2f7aa73">
+          <CubeDimensionID>Dimensao Tempo</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="994216c4-bd08-41f0-bf04-580d085e903a">
+              <AttributeID>Dim Tempo ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0d3b551f-2470-408d-ab93-e4070711c1cd">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bda2d808-1fe9-414d-8fe0-cb65e91b6dde">
+                    <TableID>dbo_FatoVendas</TableID>
+                    <ColumnID>DimTempo_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ee372659-4bbb-4ddc-9def-3a6404878003">
+          <CubeDimensionID>Dimensao Cliente</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="69272c9a-d689-4eea-a978-b0911660763d">
+              <AttributeID>Dim Cliente ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1c1b811e-208f-4fd2-9160-bc5bfa4fd96e">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="2281e04c-abe1-46f2-90b7-cca06cdef5da">
+                    <TableID>dbo_FatoVendas</TableID>
+                    <ColumnID>DimCliente_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="42b4d73a-de4c-4293-9303-5f3123b55048">
+          <CubeDimensionID>Dimensao Regiao Venda</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="dc98bbdd-8565-452f-a92a-3bc1ba927300">
+              <AttributeID>Dim Regiao Venda ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6e171b52-c8f7-42b7-953c-00cf33c3f382">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1116264c-39b5-4265-9ac1-ebd8b4fc1646">
+                    <TableID>dbo_FatoVendas</TableID>
+                    <ColumnID>DimRegiaoVenda_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="f247202c-3f1f-49f7-b7e0-faa6b8caf304">
+    <DataSourceViewID>DW XYZ</DataSourceViewID>
+  </Source>
+</Cube>

@@ -1,0 +1,471 @@
+<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4a9437cb-aafe-48d6-b776-35ab05df4aa3" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW XYZ</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Fato Vendas</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="de9ba066-4965-4ee9-ab18-c3df8f08a5ee">
+          <ID>Fato Vendas Ate 2008</ID>
+          <Name>Fato Vendas Ate 2008</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="b2a42764-f343-4509-98ba-0ada8db7b551">
+            <DataSourceID>DW XYZ</DataSourceID>
+            <QueryDefinition>SELECT [dbo].[FatoVendas].[DimProduto_ID],[dbo].[FatoVendas].[DimCliente_ID],[dbo].[FatoVendas].[DimRegiaoVenda_ID],[dbo].[FatoVendas].[DimTempo_ID],[dbo].[FatoVendas].[DimTempo_ID_Entrega],[dbo].[FatoVendas].[Venda_ID],[dbo].[FatoVendas].[DetalheVenda_ID],[dbo].[FatoVendas].[Valor_TotalVenda],[dbo].[FatoVendas].[Qtd_Vendida],[dbo].[FatoVendas].[Valor_Unitario] FROM [dbo].[FatoVendas] WHERE [dbo].[FatoVendas].[DimTempo_ID] &lt;= 20081231</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>60398</EstimatedRows>
+        </Partition>
+        <Partition dwd:design-time-name="ee410499-43f5-42cb-abfd-77ae8017cd45">
+          <ID>Fato Vendas A Partir 2009</ID>
+          <Name>Fato Vendas A Partir 2009</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="QueryBinding" dwd:design-time-name="aaf8b2a4-c978-4776-9286-02ae3c07676e">
+            <DataSourceID>DW XYZ</DataSourceID>
+            <QueryDefinition>SELECT [dbo].[FatoVendas].[DimProduto_ID],[dbo].[FatoVendas].[DimCliente_ID],[dbo].[FatoVendas].[DimRegiaoVenda_ID],[dbo].[FatoVendas].[DimTempo_ID],[dbo].[FatoVendas].[DimTempo_ID_Entrega],[dbo].[FatoVendas].[Venda_ID],[dbo].[FatoVendas].[DetalheVenda_ID],[dbo].[FatoVendas].[Valor_TotalVenda],[dbo].[FatoVendas].[Qtd_Vendida],[dbo].[FatoVendas].[Valor_Unitario] FROM [dbo].[FatoVendas] WHERE [dbo].[FatoVendas].[DimTempo_ID] &gt;= 20090101</QueryDefinition>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>60398</EstimatedRows>
+          <AggregationDesignID>AggregationDesign_Particao2_30Pct</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggregationDesign_Particao2_30Pct</ID>
+          <Name>AggregationDesign_Particao2_30Pct</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <EstimatedRows>60398</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Dim Tempo ID</AttributeID>
+                  <EstimatedCount>2191</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Data</AttributeID>
+                  <EstimatedCount>2191</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes Numero</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes Frances</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Semestre</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Ano</AttributeID>
+                  <EstimatedCount>6</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Produto</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Dim Produto ID</AttributeID>
+                  <EstimatedCount>606</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Dim Produto APP</AttributeID>
+                  <EstimatedCount>504</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Produto</AttributeID>
+                  <EstimatedCount>504</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Produto Frances</AttributeID>
+                  <EstimatedCount>238</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Descricao</AttributeID>
+                  <EstimatedCount>115</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Descricao Frances</AttributeID>
+                  <EstimatedCount>114</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Sub Categoria ID</AttributeID>
+                  <EstimatedCount>38</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Sub Categoria</AttributeID>
+                  <EstimatedCount>38</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Sub Categoria Frances</AttributeID>
+                  <EstimatedCount>38</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Categoria ID</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Categoria</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Categoria Frances</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Cor</AttributeID>
+                  <EstimatedCount>10</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Preco</AttributeID>
+                  <EstimatedCount>121</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Tamanho</AttributeID>
+                  <EstimatedCount>19</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Modelo</AttributeID>
+                  <EstimatedCount>120</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Status</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Dim Regiao Venda ID</AttributeID>
+                  <EstimatedCount>11</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Regiao</AttributeID>
+                  <EstimatedCount>11</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Pais</AttributeID>
+                  <EstimatedCount>7</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Pais Grupo</AttributeID>
+                  <EstimatedCount>4</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Cliente</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Dim Cliente ID</AttributeID>
+                  <EstimatedCount>18484</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Dim Cliente APP</AttributeID>
+                  <EstimatedCount>18484</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Nome</AttributeID>
+                  <EstimatedCount>18470</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Aniversario</AttributeID>
+                  <EstimatedCount>8252</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Estado Civil</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Sexo</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Email</AttributeID>
+                  <EstimatedCount>18484</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Renda Anual</AttributeID>
+                  <EstimatedCount>16</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Filhos</AttributeID>
+                  <EstimatedCount>6</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Formacao</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Formacao Frances</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Ocupacao</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Ocupacao Frances</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Endereco</AttributeID>
+                  <EstimatedCount>12797</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Telefone</AttributeID>
+                  <EstimatedCount>8890</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Cidade</AttributeID>
+                  <EstimatedCount>269</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Pais</AttributeID>
+                  <EstimatedCount>6</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>Dim Tempo</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Dim Tempo ID</AttributeID>
+                  <EstimatedCount>2191</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Data</AttributeID>
+                  <EstimatedCount>2191</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes Numero</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Mes Frances</AttributeID>
+                  <EstimatedCount>12</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Semestre</AttributeID>
+                  <EstimatedCount>2</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Ano</AttributeID>
+                  <EstimatedCount>6</EstimatedCount>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Regiao Venda ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Tempo ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Tempo ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 4</ID>
+              <Name>Aggregation 4</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Produto ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 5</ID>
+              <Name>Aggregation 5</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Produto ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Regiao Venda ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 6</ID>
+              <Name>Aggregation 6</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo ID Entrega</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Produto</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Regiao Venda</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Cliente</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Dim Cliente ID</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>Dim Tempo</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>
